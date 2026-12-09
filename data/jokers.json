@@ -1,0 +1,62 @@
+[
+  {
+    "id": "sos-english",
+    "title": "SOS ENGLISH",
+    "text": "Ask for the translation of one word in English. Use the target-language word in your answer.",
+    "color": "#f4a0f0"
+  },
+  {
+    "id": "switch",
+    "title": "SWITCH!",
+    "text": "Your partner completes your challenge in their target language instead. Any points earned go to you. They still take their next regular turn.",
+    "color": "#ffd93c"
+  },
+  {
+    "id": "double-trouble",
+    "title": "DOUBLE TROUBLE",
+    "text": "Double the points you earn on this challenge.",
+    "color": "#b9c3f5"
+  },
+  {
+    "id": "time-machine",
+    "title": "TIME MACHINE",
+    "text": "Get 30 extra seconds on a timed challenge.",
+    "color": "#ff792e"
+  },
+  {
+    "id": "not-today",
+    "title": "NOT TODAY",
+    "text": "Discard your challenge and draw another from your chosen level.",
+    "color": "#ff6f90"
+  },
+  {
+    "id": "help-me-darling",
+    "title": "HELP ME, DARLING",
+    "text": "Your partner can give you up to three clues in your target language.",
+    "color": "#c6ed6a"
+  },
+  {
+    "id": "charades",
+    "title": "CHARADES",
+    "text": "Mime one word you do not know. Your partner supplies the target-language word; repeat it to use it in your answer.",
+    "color": "#b699f0"
+  },
+  {
+    "id": "second-chance",
+    "title": "SECOND CHANCE",
+    "text": "Immediately retry a challenge on which you scored zero, with the original time limit. Replace your zero with the new score.",
+    "color": "#f4a0f0"
+  },
+  {
+    "id": "dictionary-pass",
+    "title": "DICTIONARY PASS",
+    "text": "Look up one word before or during your challenge.",
+    "color": "#ffd93c"
+  },
+  {
+    "id": "together",
+    "title": "TOGETHER IS BETTER",
+    "text": "Complete the challenge together in the active player’s target language. Both players receive the points earned.",
+    "color": "#b9c3f5"
+  }
+]

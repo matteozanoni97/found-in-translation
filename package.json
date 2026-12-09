@@ -1,0 +1,8 @@
+{
+  "name": "found-in-translation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

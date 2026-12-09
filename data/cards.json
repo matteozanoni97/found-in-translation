@@ -1,0 +1,802 @@
+[
+  {
+    "id": "card-001",
+    "category": "NAME IT",
+    "level": "EASY",
+    "text": "NAME 5 THINGS YOU CAN FIND IN A KITCHEN."
+  },
+  {
+    "id": "card-002",
+    "category": "NAME IT",
+    "level": "EASY",
+    "text": "NAME 5 THINGS YOU CAN FIND IN A BATHROOM."
+  },
+  {
+    "id": "card-003",
+    "category": "NAME IT",
+    "level": "EASY",
+    "text": "NAME 5 THINGS YOU CAN WEAR."
+  },
+  {
+    "id": "card-004",
+    "category": "NAME IT",
+    "level": "EASY",
+    "text": "NAME 5 VEGETABLES."
+  },
+  {
+    "id": "card-005",
+    "category": "NAME IT",
+    "level": "EASY",
+    "text": "NAME 5 FRUITS."
+  },
+  {
+    "id": "card-006",
+    "category": "NAME IT",
+    "level": "EASY",
+    "text": "NAME 5 THINGS YOU CAN FIND IN A SUPERMARKET."
+  },
+  {
+    "id": "card-007",
+    "category": "NAME IT",
+    "level": "EASY",
+    "text": "NAME 5 THINGS YOU TAKE ON HOLIDAY."
+  },
+  {
+    "id": "card-008",
+    "category": "NAME IT",
+    "level": "MEDIUM",
+    "text": "NAME 5 ANIMALS THAT LIVE IN A FOREST."
+  },
+  {
+    "id": "card-009",
+    "category": "NAME IT",
+    "level": "EASY",
+    "text": "NAME 5 THINGS YOU CAN FIND IN A BEDROOM."
+  },
+  {
+    "id": "card-010",
+    "category": "NAME IT",
+    "level": "MEDIUM",
+    "text": "NAME 5 PROFESSIONS."
+  },
+  {
+    "id": "card-011",
+    "category": "NAME IT",
+    "level": "EASY",
+    "text": "NAME 5 THINGS YOU CAN DRINK."
+  },
+  {
+    "id": "card-012",
+    "category": "NAME IT",
+    "level": "EASY",
+    "text": "NAME 5 PARTS OF THE HUMAN BODY."
+  },
+  {
+    "id": "card-013",
+    "category": "NAME IT",
+    "level": "EASY",
+    "text": "NAME 5 THINGS THAT ARE RED."
+  },
+  {
+    "id": "card-014",
+    "category": "NAME IT",
+    "level": "EASY",
+    "text": "NAME 5 THINGS YOU CAN FIND AT THE BEACH."
+  },
+  {
+    "id": "card-015",
+    "category": "NAME IT",
+    "level": "EASY",
+    "text": "NAME 5 THINGS YOU DO IN THE MORNING."
+  },
+  {
+    "id": "card-016",
+    "category": "NAME IT",
+    "level": "EASY",
+    "text": "NAME 5 THINGS YOU CAN FIND IN A RESTAURANT."
+  },
+  {
+    "id": "card-017",
+    "category": "NAME IT",
+    "level": "MEDIUM",
+    "text": "NAME 5 THINGS THAT MAKE NOISE."
+  },
+  {
+    "id": "card-018",
+    "category": "NAME IT",
+    "level": "MEDIUM",
+    "text": "NAME 5 THINGS ASSOCIATED WITH CHRISTMAS."
+  },
+  {
+    "id": "card-019",
+    "category": "NAME IT",
+    "level": "EASY",
+    "text": "NAME 5 THINGS YOU CAN FIND IN A CITY."
+  },
+  {
+    "id": "card-020",
+    "category": "NAME IT",
+    "level": "MEDIUM",
+    "text": "NAME 5 THINGS THAT MAKE YOU HAPPY."
+  },
+  {
+    "id": "card-021",
+    "category": "EXPLAIN IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE A PENGUIN.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-022",
+    "category": "EXPLAIN IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE AN UMBRELLA.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-023",
+    "category": "EXPLAIN IT",
+    "level": "HARD",
+    "text": "DESCRIBE A HANGOVER.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-024",
+    "category": "EXPLAIN IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE A WASHING MACHINE.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-025",
+    "category": "EXPLAIN IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE A MOSQUITO.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-026",
+    "category": "EXPLAIN IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE A WEDDING.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-027",
+    "category": "EXPLAIN IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE A TOOTHBRUSH.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-028",
+    "category": "EXPLAIN IT",
+    "level": "HARD",
+    "text": "DESCRIBE A NIGHTMARE.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-029",
+    "category": "EXPLAIN IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE A REFRIGERATOR.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-030",
+    "category": "EXPLAIN IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE A SAUNA.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-031",
+    "category": "EXPLAIN IT",
+    "level": "HARD",
+    "text": "DESCRIBE A TRAFFIC JAM.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-032",
+    "category": "EXPLAIN IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE A SUITCASE.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-033",
+    "category": "EXPLAIN IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE A SNOWMAN.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-034",
+    "category": "EXPLAIN IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE A BIRTHDAY CAKE.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-035",
+    "category": "EXPLAIN IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE A MOSQUITO BITE.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-036",
+    "category": "EXPLAIN IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE A REMOTE CONTROL.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-037",
+    "category": "EXPLAIN IT",
+    "level": "HARD",
+    "text": "DESCRIBE A FIRST DATE.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-038",
+    "category": "EXPLAIN IT",
+    "level": "HARD",
+    "text": "DESCRIBE A LAZY SUNDAY.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-039",
+    "category": "EXPLAIN IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE A GARLIC CLOVE.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-040",
+    "category": "EXPLAIN IT",
+    "level": "HARD",
+    "text": "DESCRIBE A TERRIBLE HAIRCUT.",
+    "note": "DON’T SAY THE WORD. NO MIMING."
+  },
+  {
+    "id": "card-041",
+    "category": "SURVIVE IT",
+    "level": "EASY",
+    "text": "ORDER BREAKFAST IN A CAFÉ."
+  },
+  {
+    "id": "card-042",
+    "category": "SURVIVE IT",
+    "level": "MEDIUM",
+    "text": "ASK A STRANGER FOR DIRECTIONS TO THE TRAIN STATION."
+  },
+  {
+    "id": "card-043",
+    "category": "SURVIVE IT",
+    "level": "HARD",
+    "text": "EXPLAIN TO A DOCTOR WHY YOU FEEL UNWELL."
+  },
+  {
+    "id": "card-044",
+    "category": "SURVIVE IT",
+    "level": "MEDIUM",
+    "text": "RETURN A SWEATER THAT IS TOO SMALL."
+  },
+  {
+    "id": "card-045",
+    "category": "SURVIVE IT",
+    "level": "MEDIUM",
+    "text": "BOOK A TABLE FOR TWO AT A RESTAURANT."
+  },
+  {
+    "id": "card-046",
+    "category": "SURVIVE IT",
+    "level": "EASY",
+    "text": "COMPLAIN ABOUT YOUR COLD PIZZA."
+  },
+  {
+    "id": "card-047",
+    "category": "SURVIVE IT",
+    "level": "EASY",
+    "text": "ASK SOMEONE TO TAKE A PICTURE OF YOU."
+  },
+  {
+    "id": "card-048",
+    "category": "SURVIVE IT",
+    "level": "EASY",
+    "text": "INTRODUCE YOURSELF TO YOUR PARTNER’S GRANDPARENTS."
+  },
+  {
+    "id": "card-049",
+    "category": "SURVIVE IT",
+    "level": "MEDIUM",
+    "text": "EXPLAIN THAT YOU HAVE LOST YOUR LUGGAGE."
+  },
+  {
+    "id": "card-050",
+    "category": "SURVIVE IT",
+    "level": "EASY",
+    "text": "BUY A TRAIN TICKET."
+  },
+  {
+    "id": "card-051",
+    "category": "SURVIVE IT",
+    "level": "EASY",
+    "text": "ASK FOR HELP FINDING SOMETHING IN A SUPERMARKET."
+  },
+  {
+    "id": "card-052",
+    "category": "SURVIVE IT",
+    "level": "MEDIUM",
+    "text": "INVITE YOUR NEIGHBOURS TO DINNER."
+  },
+  {
+    "id": "card-053",
+    "category": "SURVIVE IT",
+    "level": "HARD",
+    "text": "EXPLAIN TO A HAIRDRESSER HOW YOU WANT YOUR HAIR CUT."
+  },
+  {
+    "id": "card-054",
+    "category": "SURVIVE IT",
+    "level": "HARD",
+    "text": "CALL YOUR BOSS AND EXPLAIN WHY YOU ARE LATE."
+  },
+  {
+    "id": "card-055",
+    "category": "SURVIVE IT",
+    "level": "MEDIUM",
+    "text": "ASK SOMEONE TO TURN DOWN THEIR MUSIC."
+  },
+  {
+    "id": "card-056",
+    "category": "SURVIVE IT",
+    "level": "HARD",
+    "text": "ORDER A MEAL WITHOUT KNOWING WHAT’S ON THE MENU. ASK QUESTIONS."
+  },
+  {
+    "id": "card-057",
+    "category": "SURVIVE IT",
+    "level": "MEDIUM",
+    "text": "EXPLAIN THAT YOUR HOTEL ROOM IS TOO COLD."
+  },
+  {
+    "id": "card-058",
+    "category": "SURVIVE IT",
+    "level": "MEDIUM",
+    "text": "BUY A PRESENT FOR YOUR MOTHER-IN-LAW."
+  },
+  {
+    "id": "card-059",
+    "category": "SURVIVE IT",
+    "level": "MEDIUM",
+    "text": "MAKE SMALL TALK WITH A STRANGER ABOUT THE WEATHER."
+  },
+  {
+    "id": "card-060",
+    "category": "SURVIVE IT",
+    "level": "HARD",
+    "text": "EXPLAIN TO A POLICE OFFICER THAT YOU HAVE LOST YOUR WALLET."
+  },
+  {
+    "id": "card-061",
+    "category": "LOVE IT",
+    "level": "MEDIUM",
+    "text": "SAY THREE THINGS YOU LOVE ABOUT YOUR PARTNER."
+  },
+  {
+    "id": "card-062",
+    "category": "LOVE IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE YOUR FIRST IMPRESSION OF YOUR PARTNER."
+  },
+  {
+    "id": "card-063",
+    "category": "LOVE IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE YOUR PERFECT SUNDAY TOGETHER."
+  },
+  {
+    "id": "card-064",
+    "category": "LOVE IT",
+    "level": "MEDIUM",
+    "text": "EXPLAIN YOUR PARTNER’S MOST ANNOYING HABIT."
+  },
+  {
+    "id": "card-065",
+    "category": "LOVE IT",
+    "level": "HARD",
+    "text": "TELL THE STORY OF YOUR FIRST DATE."
+  },
+  {
+    "id": "card-066",
+    "category": "LOVE IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE YOUR DREAM HOUSE TOGETHER."
+  },
+  {
+    "id": "card-067",
+    "category": "LOVE IT",
+    "level": "HARD",
+    "text": "EXPLAIN WHY YOUR PARTNER WOULD MAKE A TERRIBLE SPY."
+  },
+  {
+    "id": "card-068",
+    "category": "LOVE IT",
+    "level": "HARD",
+    "text": "DESCRIBE YOUR FAVOURITE MEMORY TOGETHER."
+  },
+  {
+    "id": "card-069",
+    "category": "LOVE IT",
+    "level": "MEDIUM",
+    "text": "GIVE YOUR PARTNER THREE UNUSUAL COMPLIMENTS."
+  },
+  {
+    "id": "card-070",
+    "category": "LOVE IT",
+    "level": "MEDIUM",
+    "text": "EXPLAIN WHAT YOUR PARTNER DOES BETTER THAN YOU."
+  },
+  {
+    "id": "card-071",
+    "category": "LOVE IT",
+    "level": "MEDIUM",
+    "text": "DESCRIBE YOUR IDEAL HOLIDAY TOGETHER."
+  },
+  {
+    "id": "card-072",
+    "category": "LOVE IT",
+    "level": "MEDIUM",
+    "text": "TELL YOUR PARTNER SOMETHING YOU ARE PROUD OF."
+  },
+  {
+    "id": "card-073",
+    "category": "LOVE IT",
+    "level": "HARD",
+    "text": "EXPLAIN WHAT YOU WOULD DO IF YOU WON THE LOTTERY TOGETHER."
+  },
+  {
+    "id": "card-074",
+    "category": "LOVE IT",
+    "level": "HARD",
+    "text": "DESCRIBE YOUR PARTNER AS IF THEY WERE AN ANIMAL."
+  },
+  {
+    "id": "card-075",
+    "category": "LOVE IT",
+    "level": "MEDIUM",
+    "text": "EXPLAIN WHAT YOU MISS MOST WHEN YOUR PARTNER IS AWAY."
+  },
+  {
+    "id": "card-076",
+    "category": "LOVE IT",
+    "level": "HARD",
+    "text": "DESCRIBE WHAT YOU THINK YOUR LIFE WILL LOOK LIKE IN TEN YEARS."
+  },
+  {
+    "id": "card-077",
+    "category": "LOVE IT",
+    "level": "HARD",
+    "text": "TELL YOUR PARTNER ABOUT AN EMBARRASSING CHILDHOOD MEMORY."
+  },
+  {
+    "id": "card-078",
+    "category": "LOVE IT",
+    "level": "HARD",
+    "text": "DESCRIBE THE FUNNIEST THING YOUR PARTNER HAS EVER DONE."
+  },
+  {
+    "id": "card-079",
+    "category": "LOVE IT",
+    "level": "HARD",
+    "text": "EXPLAIN WHAT YOUR PARTNER SHOULD NEVER BE ALLOWED TO COOK."
+  },
+  {
+    "id": "card-080",
+    "category": "LOVE IT",
+    "level": "HARD",
+    "text": "INVENT A ROMANTIC DECLARATION WITHOUT USING THE WORD “LOVE”."
+  },
+  {
+    "id": "card-081",
+    "category": "QUICK FIRE",
+    "level": "MEDIUM",
+    "text": "NAME A FOOD, AN ANIMAL AND AN OBJECT STARTING WITH M."
+  },
+  {
+    "id": "card-082",
+    "category": "QUICK FIRE",
+    "level": "EASY",
+    "text": "NAME 3 THINGS THAT ARE USUALLY COLD."
+  },
+  {
+    "id": "card-083",
+    "category": "QUICK FIRE",
+    "level": "MEDIUM",
+    "text": "NAME 3 THINGS YOU SHOULD NEVER PUT IN A WASHING MACHINE."
+  },
+  {
+    "id": "card-084",
+    "category": "QUICK FIRE",
+    "level": "MEDIUM",
+    "text": "NAME A PROFESSION, A FOOD AND AN ANIMAL STARTING WITH S."
+  },
+  {
+    "id": "card-085",
+    "category": "QUICK FIRE",
+    "level": "EASY",
+    "text": "NAME 3 THINGS THAT SMELL GOOD."
+  },
+  {
+    "id": "card-086",
+    "category": "QUICK FIRE",
+    "level": "HARD",
+    "text": "NAME 3 EXCUSES FOR BEING LATE."
+  },
+  {
+    "id": "card-087",
+    "category": "QUICK FIRE",
+    "level": "EASY",
+    "text": "NAME 3 THINGS YOU CAN DO WITH YOUR HANDS."
+  },
+  {
+    "id": "card-088",
+    "category": "QUICK FIRE",
+    "level": "MEDIUM",
+    "text": "NAME 3 THINGS YOU WOULDN’T WANT TO FIND IN YOUR BED."
+  },
+  {
+    "id": "card-089",
+    "category": "QUICK FIRE",
+    "level": "MEDIUM",
+    "text": "NAME A DRINK, AN OBJECT AND AN ANIMAL STARTING WITH B."
+  },
+  {
+    "id": "card-090",
+    "category": "QUICK FIRE",
+    "level": "MEDIUM",
+    "text": "NAME 3 THINGS THAT ARE DIFFICULT TO OPEN."
+  },
+  {
+    "id": "card-091",
+    "category": "QUICK FIRE",
+    "level": "HARD",
+    "text": "NAME 3 THINGS YOU SHOULDN’T SAY ON A FIRST DATE."
+  },
+  {
+    "id": "card-092",
+    "category": "QUICK FIRE",
+    "level": "EASY",
+    "text": "NAME 3 THINGS THAT ARE ROUND."
+  },
+  {
+    "id": "card-093",
+    "category": "QUICK FIRE",
+    "level": "MEDIUM",
+    "text": "NAME 3 THINGS YOU WOULD TAKE TO A DESERT ISLAND."
+  },
+  {
+    "id": "card-094",
+    "category": "QUICK FIRE",
+    "level": "EASY",
+    "text": "NAME 3 THINGS THAT ARE EXPENSIVE."
+  },
+  {
+    "id": "card-095",
+    "category": "QUICK FIRE",
+    "level": "MEDIUM",
+    "text": "NAME A FOOD, A PROFESSION AND AN OBJECT STARTING WITH P."
+  },
+  {
+    "id": "card-096",
+    "category": "QUICK FIRE",
+    "level": "EASY",
+    "text": "NAME 3 THINGS YOU CAN BREAK."
+  },
+  {
+    "id": "card-097",
+    "category": "QUICK FIRE",
+    "level": "MEDIUM",
+    "text": "NAME 3 THINGS YOU WOULD NEVER EAT FOR BREAKFAST."
+  },
+  {
+    "id": "card-098",
+    "category": "QUICK FIRE",
+    "level": "MEDIUM",
+    "text": "NAME 3 THINGS YOU CAN DO WITHOUT ELECTRICITY."
+  },
+  {
+    "id": "card-099",
+    "category": "QUICK FIRE",
+    "level": "HARD",
+    "text": "NAME 3 THINGS YOU WOULDN’T WANT TO HEAR ON AN AIRPLANE."
+  },
+  {
+    "id": "card-100",
+    "category": "QUICK FIRE",
+    "level": "MEDIUM",
+    "text": "NAME 3 TERRIBLE CHRISTMAS PRESENTS."
+  },
+  {
+    "id": "card-101",
+    "category": "WHAT IF?",
+    "level": "MEDIUM",
+    "text": "YOU WAKE UP AS A CAT. DESCRIBE YOUR DAY."
+  },
+  {
+    "id": "card-102",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "CONVINCE YOUR PARTNER TO ADOPT A PENGUIN."
+  },
+  {
+    "id": "card-103",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "SELL YOUR PARTNER A COMPLETELY USELESS OBJECT."
+  },
+  {
+    "id": "card-104",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "INVENT A RIDICULOUS NEW NATIONAL HOLIDAY."
+  },
+  {
+    "id": "card-105",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "EXPLAIN WHY YOU WOULD BE A TERRIBLE PRESIDENT."
+  },
+  {
+    "id": "card-106",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "INVENT A NEW FLAVOUR OF ICE CREAM AND ADVERTISE IT."
+  },
+  {
+    "id": "card-107",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "YOU ARE A GHOST. EXPLAIN HOW YOU WOULD HAUNT YOUR PARTNER."
+  },
+  {
+    "id": "card-108",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "CONVINCE YOUR PARTNER THAT MONDAYS SHOULD BE ILLEGAL."
+  },
+  {
+    "id": "card-109",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "INVENT AN EXCUSE FOR HAVING A CROCODILE IN YOUR BATHROOM."
+  },
+  {
+    "id": "card-110",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "GIVE A MOTIVATIONAL SPEECH TO A POTATO."
+  },
+  {
+    "id": "card-111",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "EXPLAIN HOW YOU WOULD SURVIVE A ZOMBIE APOCALYPSE."
+  },
+  {
+    "id": "card-112",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "INVENT A NEW SPORT AND EXPLAIN ITS RULES."
+  },
+  {
+    "id": "card-113",
+    "category": "WHAT IF?",
+    "level": "MEDIUM",
+    "text": "YOU ARE OPENING A RESTAURANT. DESCRIBE ITS TERRIBLE MENU."
+  },
+  {
+    "id": "card-114",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "CONVINCE YOUR PARTNER TO MOVE TO THE NORTH POLE."
+  },
+  {
+    "id": "card-115",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "EXPLAIN WHY YOU DESERVE A NOBEL PRIZE."
+  },
+  {
+    "id": "card-116",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "INVENT A SUPERHERO WITH A COMPLETELY USELESS SUPERPOWER."
+  },
+  {
+    "id": "card-117",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "DESCRIBE YOUR LIFE IF YOU WERE A MILLIONAIRE FOR ONE DAY."
+  },
+  {
+    "id": "card-118",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "PRETEND YOU ARE A TOUR GUIDE SHOWING SOMEONE AROUND YOUR BEDROOM."
+  },
+  {
+    "id": "card-119",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "EXPLAIN TO AN ALIEN WHAT CHRISTMAS IS."
+  },
+  {
+    "id": "card-120",
+    "category": "WHAT IF?",
+    "level": "HARD",
+    "text": "INVENT A FAIRY TALE IN WHICH YOUR PARTNER IS THE MAIN CHARACTER."
+  },
+  {
+    "id": "card-121",
+    "category": "CULTURE CLASH",
+    "level": "HARD",
+    "text": "EXPLAIN A TRADITION FROM YOUR COUNTRY THAT YOUR PARTNER FINDS STRANGE."
+  },
+  {
+    "id": "card-122",
+    "category": "CULTURE CLASH",
+    "level": "MEDIUM",
+    "text": "DESCRIBE A TYPICAL CHRISTMAS IN YOUR COUNTRY."
+  },
+  {
+    "id": "card-123",
+    "category": "CULTURE CLASH",
+    "level": "HARD",
+    "text": "TEACH YOUR PARTNER AN EXPRESSION THAT DOESN’T TRANSLATE WELL INTO ENGLISH."
+  },
+  {
+    "id": "card-124",
+    "category": "CULTURE CLASH",
+    "level": "HARD",
+    "text": "EXPLAIN WHAT PEOPLE FROM YOUR COUNTRY DO DIFFERENTLY AT DINNER."
+  },
+  {
+    "id": "card-125",
+    "category": "CULTURE CLASH",
+    "level": "MEDIUM",
+    "text": "INVENT A DISH THAT COMBINES ITALIAN AND SWEDISH CUISINE."
+  },
+  {
+    "id": "card-126",
+    "category": "CULTURE CLASH",
+    "level": "HARD",
+    "text": "DESCRIBE A STEREOTYPE ABOUT YOUR COUNTRY THAT IS ACTUALLY TRUE FOR YOU."
+  },
+  {
+    "id": "card-127",
+    "category": "CULTURE CLASH",
+    "level": "MEDIUM",
+    "text": "TEACH YOUR PARTNER A FUNNY CHILDHOOD EXPRESSION."
+  },
+  {
+    "id": "card-128",
+    "category": "CULTURE CLASH",
+    "level": "MEDIUM",
+    "text": "DESCRIBE A TYPICAL SUMMER IN YOUR COUNTRY."
+  },
+  {
+    "id": "card-129",
+    "category": "CULTURE CLASH",
+    "level": "HARD",
+    "text": "EXPLAIN WHAT YOU FIND MOST SURPRISING ABOUT YOUR PARTNER’S CULTURE."
+  },
+  {
+    "id": "card-130",
+    "category": "CULTURE CLASH",
+    "level": "HARD",
+    "text": "INVENT A NEW TRADITION THAT COMBINES BOTH YOUR CULTURES."
+  }
+]

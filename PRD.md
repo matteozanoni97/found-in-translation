@@ -156,9 +156,9 @@ in altre lingue, storico.
 
 | Prerequisito | Stato |
 |---|---|
-| PDF sorgente (fronti 130 sfide, retro per livello, 10 joker, retro joker, carta regole) in locale per estrarre testi, colori e font | Il testo è selezionabile: l'08/12/2026 sono stati estratti dal visore di Drive i testi di 130 sfide (27 EASY, 55 MEDIUM, 48 HARD), dei 10 joker e della carta regole. **Disponibile** dall'08/12/2026 in `../fonti/` (i 5 PDF, senza il segnapunti con i nomi; fuori da git). Tutto vettoriale, nessuna immagine raster; font incorporati Abril Fatface (titoli) e un sans indicato come "Poppin" (testo), da confermare in estrazione. La cartella Drive sta su un altro account e il connettore Drive non la vede: per aggiornamenti si passa dal browser |
-| Font delle carte con licenza che ne permetta l'uso sul web (es. Google Fonts, OFL) | Abril Fatface è su Google Fonts (OFL), da includere nel repository per l'uso offline; il sans va identificato con certezza; se non libero, scegliere il sostituto più vicino e annotarlo in `DECISIONS.md` |
-| Account GitHub e repository pubblico nuovo | Disponibile (account di Matteo); repository da creare |
+| PDF sorgente (fronti 130 sfide, retro per livello, 10 joker, retro joker, carta regole) in locale per estrarre testi, colori e font | Il testo è selezionabile: l'08/12/2026 sono stati estratti dal visore di Drive i testi di 130 sfide (27 EASY, 55 MEDIUM, 48 HARD), dei 10 joker e della carta regole. **Disponibile** dall'08/12/2026 in `../fonti/` (i 5 PDF, senza il segnapunti con i nomi; fuori da git). Tutto vettoriale, nessuna immagine raster; font incorporati Abril Fatface (titoli) e un sans indicato come "Poppin" (testo), identificato come font Calligraphr. La cartella Drive sta su un altro account e il connettore Drive non la vede: per aggiornamenti si passa dal browser |
+| Font delle carte con licenza che ne permetta l'uso sul web (es. Google Fonts, OFL) | Abril Fatface e Poppins (OFL) sono inclusi per l'uso offline. La scelta di Poppins per il testo dell'interfaccia è documentata in `DECISIONS.md` |
+| Account GitHub e repository pubblico | Disponibile. Repository pubblico: github.com/matteozanoni97/found-in-translation |
 | Nessuna chiave, servizio o variabile d'ambiente | Non serve |
 
 ## Criteri di riuscita e prove
@@ -179,5 +179,4 @@ in altre lingue, storico.
   spareggio tra i soli giocatori in parità).
 - Riferimenti: `../PROGETTO.md` (stampa del mazzo), carta regole e PDF su
   Drive, `../../guida-sviluppo-app.md`, `_shared/metodi/prd-prodotti.md`.
-- Registro delle decisioni di sviluppo: `DECISIONS.md` (da creare con il
-  repository).
+- Registro delle decisioni di sviluppo: `DECISIONS.md`.
