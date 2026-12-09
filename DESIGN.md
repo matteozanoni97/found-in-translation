@@ -1,6 +1,6 @@
 # Found in Translation
 
-The physical deck defines the appearance. Its cover wordmark is reproduced as vector artwork. Colored difficulty backs sit behind the cover on the setup screen. During play, the category card takes the center of the screen and the player controls sit beneath it.
+The physical deck defines the appearance. Its cover wordmark is reproduced as vector artwork. Colored difficulty backs sit behind the cover on the setup screen. On wider screens, the vertical cover sits beside the setup form. On phones, a compact horizontal cover sits above the form. During play, the category card takes the center of the screen. The primary action uses an ink fill, the joker control has an outline, and Pass is underlined.
 
 | Surface | Color |
 |---|---|

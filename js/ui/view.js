@@ -148,7 +148,7 @@ function judge(game, catalog, expired) {
       ${heading(`Pass the phone to ${playerName(game, 1 - actingPlayer(game))}`)}
       <fieldset class="score-picker">
         <legend>${instruction}</legend>
-        <div class="score-choices">${choices}</div>
+        <div class="score-choices ${rule.kind}">${choices}</div>
       </fieldset>
       <p class="score-preview" aria-live="polite"></p>
       ${button('score', `Save score ${icon('arrow')}`)}

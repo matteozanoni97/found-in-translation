@@ -322,7 +322,8 @@ input::placeholder { color: var(--muted); opacity: 1; }
 .score-picker { margin-top: 20px; }
 .score-picker legend { font-weight: 600; }
 .score-choices { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
-.score-choice { flex: 1 0 40px; }
+.score-choice { flex: 1 0 44px; }
+.score-choices.ideas { display: grid; grid-template-columns: repeat(6, minmax(44px, 1fr)); }
 .score-choice input:checked + span { color: #fff; background: var(--ink); border-color: var(--ink); }
 .judge-panel > .score-preview { margin: 13px 0; font-size: .88rem; font-weight: 600; }
 .judge-panel > .time-up { margin: 0 0 6px; font-size: .8rem; font-weight: 600; }
@@ -384,9 +385,23 @@ dialog::backdrop { background: rgb(17 17 17 / 53%); }
   .start-game { margin-top: 13px; }
 }
 
+@media (max-width: 386px) {
+  .score-choices.ideas { grid-template-columns: repeat(3, minmax(44px, 1fr)); }
+}
+
 @media (max-width: 355px) {
   .frame { width: calc(100% - 24px); }
   .header-actions { gap: 2px; }
   .header-actions .icon { display: none; }
   .challenge { min-height: 360px; }
+}
+
+@media (forced-colors: active) {
+  .level input:checked + span, .score-choice input:checked + span {
+    forced-color-adjust: none;
+    color: HighlightText;
+    background: Highlight;
+    border-color: Highlight;
+    box-shadow: none;
+  }
 }
